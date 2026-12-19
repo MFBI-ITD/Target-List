@@ -27,3 +27,5 @@ assistant-h5.visbody.com
 moti.visbody.ai
 matomo.visbodyfit.com
 admin.visbody.ai
+explorer.dashboard.visbody.com
+s3.eu-west-3.amazonaws.com
